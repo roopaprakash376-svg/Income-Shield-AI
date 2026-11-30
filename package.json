@@ -1,0 +1,10 @@
+{
+  "name": "incomeshield-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Income stability and financial planning for gig workers",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev"
+  }
+}
